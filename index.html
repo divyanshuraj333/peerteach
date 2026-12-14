@@ -51,11 +51,56 @@
         </svg>
       </div>
 
+      <!-- Flying Birds -->
+      <div class="bird bird-1" data-depth="0.03">
+        <svg viewBox="0 0 48 24" width="42" height="21">
+          <path class="wing" d="M2 14 Q 12 2 24 12 Q 36 2 46 14" fill="none" stroke="#4e7d4a" stroke-width="2.4" stroke-linecap="round" />
+        </svg>
+      </div>
+      <div class="bird bird-2" data-depth="0.02">
+        <svg viewBox="0 0 48 24" width="32" height="16">
+          <path class="wing" d="M2 14 Q 12 2 24 12 Q 36 2 46 14" fill="none" stroke="#5c8a58" stroke-width="2.4" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Floating Sparkles / Leaves -->
+      <div class="sparkle s-1"></div>
+      <div class="sparkle s-2"></div>
+      <div class="sparkle s-3"></div>
+      <div class="sparkle s-4"></div>
+      <div class="sparkle s-5"></div>
+
       <!-- Floating Editorial Skill Cards & Notes -->
       <div class="float-widget widget-code" data-depth="0.05">
         <div class="widget-dot-row"><span></span><span></span><span></span></div>
         <div class="widget-line w-70"></div>
         <div class="widget-line w-50"></div>
+      </div>
+
+      <div class="float-widget widget-peers" data-depth="0.05">
+        <svg viewBox="0 0 90 54" width="84" height="50">
+          <circle cx="45" cy="27" r="20" fill="none" stroke="#4e7d4a" stroke-width="1.6" stroke-dasharray="4 3" class="orbit-ring" />
+          <circle cx="24" cy="27" r="11" fill="#88b580" />
+          <circle cx="24" cy="24" r="4" fill="#faf8f3" />
+          <path d="M17 34a7 7 0 0 1 14 0" fill="#faf8f3" />
+          <circle cx="66" cy="27" r="11" fill="#4e7d4a" />
+          <circle cx="66" cy="24" r="4" fill="#faf8f3" />
+          <path d="M59 34a7 7 0 0 1 14 0" fill="#faf8f3" />
+        </svg>
+      </div>
+
+      <div class="float-widget widget-book" data-depth="0.04">
+        <svg viewBox="0 0 48 40" width="38" height="32">
+          <path d="M24 10 C18 6, 8 6, 4 10 L4 32 C8 28, 18 28, 24 32 C30 28, 40 28, 44 32 L44 10 C40 6, 30 6, 24 10 Z" fill="#c5dec0" stroke="#4e7d4a" stroke-width="2" />
+          <line x1="24" y1="10" x2="24" y2="32" stroke="#4e7d4a" stroke-width="2" />
+        </svg>
+      </div>
+
+      <div class="float-widget widget-video" data-depth="0.05">
+        <svg viewBox="0 0 56 38" width="48" height="32">
+          <rect x="2" y="2" width="52" height="34" rx="8" fill="#1f3326" />
+          <polygon points="23,12 23,26 36,19" fill="#c5dec0" />
+        </svg>
       </div>
 
       <div class="float-widget widget-music" data-depth="0.06">
@@ -78,15 +123,40 @@
         </svg>
       </div>
 
-      <!-- Layered Hills & Stylized Trees -->
+      <!-- Layered Hills & Wooden Fence -->
       <svg class="scene-landscape" viewBox="0 0 1440 420" preserveAspectRatio="none">
         <!-- Back Mountains -->
         <path d="M0 320 Q 220 170 460 270 T 920 220 T 1440 260 L 1440 420 L 0 420 Z" fill="#d3e3cc" opacity="0.85" />
         <!-- Mid Hills -->
         <path d="M0 350 Q 320 240 680 320 T 1440 290 L 1440 420 L 0 420 Z" fill="#b7d3ae" opacity="0.9" />
+        <!-- Bushes along fence -->
+        <g fill="#7da875" opacity="0.85">
+          <circle cx="140" cy="356" r="24" />
+          <circle cx="170" cy="360" r="18" />
+          <circle cx="420" cy="362" r="22" />
+          <circle cx="760" cy="358" r="26" />
+          <circle cx="1060" cy="360" r="22" />
+          <circle cx="1290" cy="355" r="25" />
+        </g>
+        <!-- Stylized Wooden Fence -->
+        <g stroke="#b89b72" stroke-width="4" opacity="0.7">
+          <line x1="0" y1="358" x2="1440" y2="358" />
+          <line x1="0" y1="370" x2="1440" y2="370" />
+        </g>
         <!-- Foreground Warm Beige Ground -->
         <path d="M0 375 Q 480 340 960 368 T 1440 355 L 1440 420 L 0 420 Z" fill="#e6dcc6" />
       </svg>
+
+      <!-- Animated Scooter Student gliding across ground -->
+      <div class="scooter-rider" aria-hidden="true">
+        <svg viewBox="0 0 72 64" width="66" height="58">
+          <circle cx="18" cy="54" r="6" fill="#1f3326" />
+          <circle cx="54" cy="54" r="6" fill="#1f3326" />
+          <path d="M18 54 L54 54 L48 24 L38 24" fill="none" stroke="#4e7d4a" stroke-width="3.2" stroke-linecap="round" />
+          <circle cx="32" cy="14" r="6" fill="#d8b96a" />
+          <path d="M32 21 L32 38 L24 50 M32 25 L46 27" fill="none" stroke="#1f3326" stroke-width="3.5" stroke-linecap="round" />
+        </svg>
+      </div>
 
       <!-- Left & Right Swaying Trees -->
       <svg class="scene-tree tree-left" viewBox="0 0 180 260" width="180" height="260">

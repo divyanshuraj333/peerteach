@@ -286,6 +286,139 @@ body {
   animation: bobFloat 5.8s ease-in-out infinite alternate-reverse;
 }
 
+.widget-peers {
+  top: 12%;
+  left: 18%;
+  padding: 6px 10px;
+  animation: bobFloat 6.4s ease-in-out infinite alternate;
+}
+
+.orbit-ring {
+  transform-origin: 45px 27px;
+  animation: spinSlow 18s linear infinite;
+}
+
+.widget-book {
+  top: 52%;
+  left: 5%;
+  padding: 10px 12px;
+  animation: bobFloat 5.2s ease-in-out infinite alternate-reverse;
+}
+
+.widget-video {
+  top: 50%;
+  right: 5%;
+  padding: 8px 10px;
+  animation: bobFloat 6s ease-in-out infinite alternate;
+  animation-delay: -2s;
+}
+
+/* Flying Birds */
+.bird {
+  position: absolute;
+  will-change: transform;
+}
+
+.bird-1 {
+  top: 18%;
+  left: -60px;
+  animation: flyAcross 22s linear infinite;
+}
+
+.bird-2 {
+  top: 23%;
+  left: -90px;
+  animation: flyAcross 26s linear infinite;
+  animation-delay: -11s;
+}
+
+.bird .wing {
+  transform-origin: center;
+  animation: flapWing 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes flyAcross {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(28vw) translateY(-16px);
+  }
+  50% {
+    transform: translateX(56vw) translateY(6px);
+  }
+  75% {
+    transform: translateX(84vw) translateY(-12px);
+  }
+  100% {
+    transform: translateX(calc(100vw + 100px)) translateY(0);
+  }
+}
+
+@keyframes flapWing {
+  0% {
+    transform: scaleY(1);
+  }
+  100% {
+    transform: scaleY(0.55);
+  }
+}
+
+/* Floating Sparkles */
+.sparkle {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f7e3a1 0%, #88b580 100%);
+  opacity: 0;
+  animation: floatSparkle 7s ease-in-out infinite;
+}
+
+.s-1 { bottom: 18%; left: 22%; animation-delay: 0s; }
+.s-2 { bottom: 25%; left: 45%; animation-delay: 1.8s; }
+.s-3 { bottom: 16%; right: 26%; animation-delay: 3.1s; }
+.s-4 { bottom: 30%; right: 38%; animation-delay: 4.5s; }
+.s-5 { bottom: 20%; left: 65%; animation-delay: 2.4s; }
+
+@keyframes floatSparkle {
+  0% {
+    transform: translateY(0) scale(0.5);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.75;
+  }
+  70% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-90px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+/* Scooter Rider gliding along foreground */
+.scooter-rider {
+  position: absolute;
+  bottom: 22px;
+  left: -90px;
+  z-index: 1;
+  animation: rideAcross 19s linear infinite;
+}
+
+@keyframes rideAcross {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(calc(50vw + 45px)) translateY(-3px);
+  }
+  100% {
+    transform: translateX(calc(100vw + 160px)) translateY(0);
+  }
+}
+
 @keyframes bobFloat {
   0% {
     transform: translateY(0px) rotate(-1deg);
