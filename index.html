@@ -15,10 +15,95 @@
 <body>
   <!-- ================= LANDING PAGE ================= -->
   <section id="landing-view" class="landing-view" aria-label="PeerTeach Welcome">
-    <div class="landing-bg-shapes" aria-hidden="true">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
+    <div class="landing-bg-scene" aria-hidden="true">
+      <!-- Glowing Sun & Rotating Rays -->
+      <div class="scene-sun" data-depth="0.02">
+        <svg viewBox="0 0 120 120" width="120" height="120">
+          <g class="sun-rays" stroke="#d8b96a" stroke-width="2.5" stroke-linecap="round">
+            <line x1="60" y1="6" x2="60" y2="18" />
+            <line x1="60" y1="102" x2="60" y2="114" />
+            <line x1="6" y1="60" x2="18" y2="60" />
+            <line x1="102" y1="60" x2="114" y2="60" />
+            <line x1="22" y1="22" x2="30" y2="30" />
+            <line x1="90" y1="90" x2="98" y2="98" />
+            <line x1="98" y1="22" x2="90" y2="30" />
+            <line x1="30" y1="90" x2="22" y2="98" />
+          </g>
+          <circle cx="60" cy="60" r="28" fill="#f2d680" opacity="0.85" />
+          <circle cx="60" cy="60" r="20" fill="#f7e3a1" />
+        </svg>
+      </div>
+
+      <!-- Drifting Clouds -->
+      <div class="cloud cloud-1" data-depth="0.03">
+        <svg viewBox="0 0 180 70" width="180" height="70">
+          <path d="M35 55h110a20 20 0 0 0 4-39.6A28 28 0 0 0 95 10a26 26 0 0 0-48 12A18 18 0 0 0 35 55Z" fill="#faf8f3" opacity="0.88" />
+        </svg>
+      </div>
+      <div class="cloud cloud-2" data-depth="0.02">
+        <svg viewBox="0 0 150 60" width="150" height="60">
+          <path d="M28 48h94a17 17 0 0 0 3-33.6A24 24 0 0 0 78 10a22 22 0 0 0-40 10A15 15 0 0 0 28 48Z" fill="#faf8f3" opacity="0.78" />
+        </svg>
+      </div>
+      <div class="cloud cloud-3" data-depth="0.04">
+        <svg viewBox="0 0 130 52" width="130" height="52">
+          <path d="M24 42h82a14 14 0 0 0 2-27.8A20 20 0 0 0 68 9a18 18 0 0 0-34 8A13 13 0 0 0 24 42Z" fill="#faf8f3" opacity="0.7" />
+        </svg>
+      </div>
+
+      <!-- Floating Editorial Skill Cards & Notes -->
+      <div class="float-widget widget-code" data-depth="0.05">
+        <div class="widget-dot-row"><span></span><span></span><span></span></div>
+        <div class="widget-line w-70"></div>
+        <div class="widget-line w-50"></div>
+      </div>
+
+      <div class="float-widget widget-music" data-depth="0.06">
+        <span class="note-1">♪</span>
+        <span class="note-2">♫</span>
+      </div>
+
+      <div class="float-widget widget-chat" data-depth="0.04">
+        <svg viewBox="0 0 40 40" width="26" height="26">
+          <path d="M20 33s-11-6.8-11-14.5A6.5 6.5 0 0 1 20 14a6.5 6.5 0 0 1 11 4.5C31 26.2 20 33 20 33Z" fill="#4e7d4a" opacity="0.85" />
+        </svg>
+      </div>
+
+      <div class="float-widget widget-globe" data-depth="0.05">
+        <svg viewBox="0 0 64 64" width="54" height="54">
+          <circle cx="32" cy="32" r="20" fill="#c5dec0" stroke="#4e7d4a" stroke-width="2" />
+          <ellipse cx="32" cy="32" rx="9" ry="20" fill="none" stroke="#4e7d4a" stroke-width="1.6" />
+          <line x1="12" y1="32" x2="52" y2="32" stroke="#4e7d4a" stroke-width="1.6" />
+          <ellipse cx="32" cy="32" rx="28" ry="8" transform="rotate(-24 32 32)" fill="none" stroke="#1f3326" stroke-width="1.6" stroke-dasharray="4 3" />
+        </svg>
+      </div>
+
+      <!-- Layered Hills & Stylized Trees -->
+      <svg class="scene-landscape" viewBox="0 0 1440 420" preserveAspectRatio="none">
+        <!-- Back Mountains -->
+        <path d="M0 320 Q 220 170 460 270 T 920 220 T 1440 260 L 1440 420 L 0 420 Z" fill="#d3e3cc" opacity="0.85" />
+        <!-- Mid Hills -->
+        <path d="M0 350 Q 320 240 680 320 T 1440 290 L 1440 420 L 0 420 Z" fill="#b7d3ae" opacity="0.9" />
+        <!-- Foreground Warm Beige Ground -->
+        <path d="M0 375 Q 480 340 960 368 T 1440 355 L 1440 420 L 0 420 Z" fill="#e6dcc6" />
+      </svg>
+
+      <!-- Left & Right Swaying Trees -->
+      <svg class="scene-tree tree-left" viewBox="0 0 180 260" width="180" height="260">
+        <path d="M84 255 L88 135 L100 135 L104 255 Z" fill="#8b6f4e" />
+        <path d="M92 175 L58 140 L64 134 L94 166 Z" fill="#8b6f4e" />
+        <path d="M95 162 L128 132 L133 138 L96 172 Z" fill="#8b6f4e" />
+        <circle cx="94" cy="98" r="56" fill="#6f9e69" />
+        <circle cx="58" cy="118" r="38" fill="#88b580" />
+        <circle cx="128" cy="116" r="36" fill="#5c8a58" />
+      </svg>
+
+      <svg class="scene-tree tree-right" viewBox="0 0 160 240" width="160" height="240">
+        <path d="M74 235 L78 125 L88 125 L92 235 Z" fill="#8b6f4e" />
+        <circle cx="82" cy="92" r="48" fill="#5c8a58" />
+        <circle cx="52" cy="110" r="32" fill="#88b580" />
+        <circle cx="112" cy="108" r="30" fill="#6f9e69" />
+      </svg>
     </div>
 
     <main class="landing-card">

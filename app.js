@@ -116,6 +116,19 @@ backToLandingBtn.addEventListener('click', () => {
   landingView.classList.remove('hidden');
 });
 
+// Subtle interactive parallax on landing scene
+const parallaxLayers = landingView.querySelectorAll('[data-depth]');
+landingView.addEventListener('mousemove', (e) => {
+  const cx = window.innerWidth / 2;
+  const cy = window.innerHeight / 2;
+  const dx = e.clientX - cx;
+  const dy = e.clientY - cy;
+  parallaxLayers.forEach((layer) => {
+    const depth = Number(layer.dataset.depth || 0.03);
+    layer.style.translate = `${(-dx * depth).toFixed(1)}px ${(-dy * depth).toFixed(1)}px`;
+  });
+});
+
 // ================= NAVIGATION & USER SWITCHING =================
 navTabs.forEach((btn) => {
   btn.addEventListener('click', () => {
