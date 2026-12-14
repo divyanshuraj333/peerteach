@@ -923,10 +923,11 @@ body {
 
 .panel-hero-icon {
   flex-shrink: 0;
-  padding: 6px;
-  border-radius: 14px;
-  background: var(--green-light);
+  padding: 9px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #e4efe0 0%, #faf8f3 100%);
   border: 1px solid var(--green-soft);
+  box-shadow: 0 6px 16px rgba(78, 125, 74, 0.12);
   animation: heroIconBob 3.4s ease-in-out infinite alternate;
 }
 
@@ -955,11 +956,16 @@ body {
 
 .panel-header {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
   margin-bottom: 1.35rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(120deg, rgba(228, 239, 224, 0.65) 0%, rgba(250, 248, 243, 0.9) 65%, rgba(237, 230, 214, 0.65) 100%);
+  border: 1px solid var(--beige-border);
+  box-shadow: 0 6px 20px rgba(31, 51, 38, 0.04);
 }
 
 .panel-header h2 {
@@ -1057,20 +1063,22 @@ body {
 }
 
 .offer-icon-tile {
-  width: 64px;
-  height: 64px;
-  border-radius: 14px;
-  background: var(--green-light);
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #e4efe0 0%, #faf8f3 100%);
   border: 1px solid var(--green-soft);
+  box-shadow: 0 6px 14px rgba(78, 125, 74, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: transform 0.25s ease;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
 }
 
 .offer-card:hover .offer-icon-tile {
-  transform: scale(1.06) rotate(-2deg);
+  transform: scale(1.08) rotate(-3deg);
+  box-shadow: 0 10px 20px rgba(78, 125, 74, 0.18);
 }
 
 .offer-main-col {
