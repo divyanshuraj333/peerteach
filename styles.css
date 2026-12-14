@@ -648,9 +648,9 @@ body {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(250, 248, 243, 0.92);
+  background: rgba(220, 236, 214, 0.94);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--beige-border);
+  border-bottom: 1px solid var(--green-soft);
 }
 
 .topbar-inner {
@@ -878,6 +878,25 @@ body {
   0% { transform: translate(0, 0) scale(1); }
   100% { transform: translate(35px, -25px) scale(1.1); }
 }
+
+.app-float-el {
+  position: absolute;
+  opacity: 0.28;
+  filter: drop-shadow(0 6px 14px rgba(31, 51, 38, 0.08));
+  animation: bobFloat 6.5s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.app-float-el.el-1 { top: 14%; right: 3%; animation-delay: 0s; }
+.app-float-el.el-2 { top: 38%; left: 1.5%; animation-delay: -1.5s; animation-direction: alternate-reverse; }
+.app-float-el.el-3 { top: 62%; right: 2.5%; animation-delay: -2.8s; }
+.app-float-el.el-4 { bottom: 10%; left: 2%; animation-delay: -4s; animation-direction: alternate-reverse; }
+.app-float-el.el-5 { bottom: 14%; right: 4%; animation-delay: -3.2s; }
+.app-float-el.el-6 { top: 22%; left: 2.2%; animation-delay: -5s; }
+
+.app-sp-1 { top: 28%; right: 12%; animation-delay: 0.6s; }
+.app-sp-2 { bottom: 24%; left: 18%; animation-delay: 2.1s; }
+.app-sp-3 { top: 52%; right: 16%; animation-delay: 3.7s; }
 
 .tab-panel.active {
   position: relative;
