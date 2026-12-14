@@ -140,13 +140,14 @@ body {
 .landing-card {
   position: relative;
   z-index: 2;
-  max-width: 560px;
+  max-width: 720px;
   width: 100%;
-  background: rgba(250, 248, 243, 0.85);
-  backdrop-filter: blur(16px);
-  border: 1px solid var(--beige-border);
+  background: rgba(250, 248, 243, 0.58);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(223, 214, 195, 0.75);
   border-radius: var(--radius-lg);
-  padding: 3.25rem 2.5rem;
+  padding: 4.5rem 3.5rem;
   text-align: center;
   box-shadow: var(--shadow-soft);
 }
