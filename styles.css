@@ -30,8 +30,8 @@
   --shadow-soft: 0 10px 30px rgba(31, 51, 38, 0.06);
   --shadow-hover: 0 16px 36px rgba(31, 51, 38, 0.1);
 
-  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Patrick Hand', 'Nunito', cursive, sans-serif;
 }
 
 *,
