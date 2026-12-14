@@ -15,6 +15,7 @@ import {
   rateBooking,
   completeBooking,
   createOffer,
+  addCredits,
 } from './store.js';
 
 let state = loadState();
@@ -546,6 +547,38 @@ cancelModal.addEventListener('click', (e) => {
 });
 
 // ================= MODULE 2: CREDIT WALLET =================
+document.querySelectorAll('.quick-topup-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const amount = Number(btn.dataset.amount);
+    const res = addCredits(state, { amount, label: `Purchased ${amount}-Credit Pack` });
+    if (!res.ok) {
+      showToast(res.error, 'error');
+      return;
+    }
+    showToast(`Added +${res.added} credits! New balance: ${res.newBalance} cr.`);
+    renderAll();
+  });
+});
+
+const customTopupForm = document.getElementById('custom-topup-form');
+const customTopupInput = document.getElementById('custom-topup-amount');
+if (customTopupForm) {
+  customTopupForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const res = addCredits(state, {
+      amount: customTopupInput.value,
+      label: 'Wallet Top-Up',
+    });
+    if (!res.ok) {
+      showToast(res.error, 'error');
+      return;
+    }
+    customTopupForm.reset();
+    showToast(`Added +${res.added} credits! New balance: ${res.newBalance} cr.`);
+    renderAll();
+  });
+}
+
 function renderWallet() {
   const userId = state.currentUserId;
   const entries = getUserLedger(state, userId);

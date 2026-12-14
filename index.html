@@ -332,6 +332,36 @@
 
         <div class="wallet-summary-grid" id="wallet-summary"></div>
 
+        <div class="card topup-card">
+          <div class="topup-row">
+            <div>
+              <h3>Add / Buy Credits</h3>
+              <p class="muted-hint" style="margin: 0.2rem 0 0;">
+                Need more time credits? Pick a quick pack or enter a custom amount (recorded in your ledger).
+              </p>
+            </div>
+            <div class="topup-controls">
+              <div class="topup-packs">
+                <button class="btn-secondary quick-topup-btn" data-amount="5" type="button">+5 Credits</button>
+                <button class="btn-secondary quick-topup-btn" data-amount="10" type="button">+10 Credits</button>
+                <button class="btn-secondary quick-topup-btn" data-amount="20" type="button">+20 Credits</button>
+              </div>
+              <form id="custom-topup-form" class="custom-topup-form" novalidate>
+                <label for="custom-topup-amount" class="sr-only">Custom credit amount</label>
+                <input
+                  id="custom-topup-amount"
+                  type="number"
+                  min="1"
+                  max="50"
+                  placeholder="Custom (1–50)"
+                  required
+                />
+                <button class="btn-primary" type="submit">Buy Credits</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
         <div class="card ledger-card">
           <div class="card-header-row">
             <h3>Transaction Ledger</h3>

@@ -367,3 +367,28 @@ export function createOffer(
   saveState(state);
   return { ok: true, offer: newOffer };
 }
+
+export function addCredits(state, { amount, label = 'Wallet Top-Up', nowMs = Date.now() }) {
+  const numAmount = Number(amount);
+  if (!Number.isInteger(numAmount) || numAmount < 1 || numAmount > 50) {
+    return { ok: false, error: 'Please enter a whole credit amount between 1 and 50.' };
+  }
+
+  const user = getUserById(state, state.currentUserId);
+  const topupId = `TOP-${Math.floor(1000 + Math.random() * 9000)}`;
+
+  state.ledger.push({
+    id: `LED-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+    userId: state.currentUserId,
+    type: 'Top-Up',
+    amount: numAmount,
+    bookingId: topupId,
+    description: `${label} (+${numAmount} credit${numAmount === 1 ? '' : 's'}) for ${
+      user ? user.name : 'Member'
+    }`,
+    timestamp: new Date(nowMs).toISOString(),
+  });
+
+  saveState(state);
+  return { ok: true, added: numAmount, newBalance: getUserBalance(state, state.currentUserId) };
+}
