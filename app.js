@@ -252,28 +252,35 @@ function renderMarketplace() {
 
       const btnDisabled = isFullyBooked || isOwnOffer ? 'disabled' : '';
       const btnLabel = isOwnOffer ? 'Your Offer' : isFullyBooked ? 'Fully Booked' : 'Book Session';
+      const nextSlotText =
+        openSlots.length > 0 ? `Next slot: ${formatDateTime(openSlots[0].startTime)}` : 'No upcoming open slots';
 
       return `
         <article class="offer-card" style="--i: ${idx}">
-          <div>
+          <div class="offer-icon-tile" aria-hidden="true">
+            <img src="${iconSrc}" alt="" width="38" height="38" />
+          </div>
+
+          <div class="offer-main-col">
             <div class="offer-card-top">
-              <span class="badge badge-beige">
-                <img src="${iconSrc}" alt="" class="cat-mini-icon" width="16" height="16" />
-                ${escapeHtml(offer.category)} · ${escapeHtml(offer.level)}
-              </span>
+              <span class="badge badge-beige">${escapeHtml(offer.category)} · ${escapeHtml(offer.level)}</span>
               ${statusBadge}
             </div>
             <h3 class="offer-title">${escapeHtml(offer.title)}</h3>
-            <div class="offer-mentor">Mentor: <strong>${escapeHtml(mentor ? mentor.name : 'Unknown')}</strong></div>
+            <div class="offer-mentor">
+              Mentor: <strong>${escapeHtml(mentor ? mentor.name : 'Unknown')}</strong>
+              ${mentor ? `<span class="mentor-major">· ${escapeHtml(mentor.major)}</span>` : ''}
+            </div>
             <p class="offer-desc">${escapeHtml(offer.description)}</p>
+            <div class="offer-next-slot">◷ ${escapeHtml(nextSlotText)}</div>
           </div>
 
-          <div>
+          <div class="offer-action-col">
             <div class="offer-meta-row">
-              <span>◷ ${offer.durationMins} mins</span>
+              <span>${offer.durationMins} mins</span>
               <span class="offer-rating">${ratingText}</span>
             </div>
-            <div class="offer-footer" style="margin-top: 0.85rem;">
+            <div class="offer-footer">
               <div class="offer-cost">${offer.cost} <span>credit${offer.cost === 1 ? '' : 's'}</span></div>
               <button class="btn-primary book-offer-btn" data-offer-id="${offer.id}" ${btnDisabled} type="button">
                 ${btnLabel}
