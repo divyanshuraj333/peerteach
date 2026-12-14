@@ -1449,51 +1449,35 @@ body {
   margin-bottom: 1.25rem;
 }
 
-.topup-card {
-  margin-bottom: 1.25rem;
-  background: linear-gradient(120deg, rgba(228, 239, 224, 0.45) 0%, rgba(250, 248, 243, 0.95) 100%);
-}
-
-.topup-card h3 {
-  margin: 0;
-}
-
-.topup-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-  flex-wrap: wrap;
-}
-
 .topup-controls {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.65rem;
   flex-wrap: wrap;
 }
 
 .topup-packs {
   display: flex;
-  gap: 0.5rem;
+  gap: 0.45rem;
   flex-wrap: wrap;
 }
 
 .custom-topup-form {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .custom-topup-form input {
-  width: 130px;
+  width: 96px;
+  min-width: 96px;
   font-family: var(--font-sans);
   font-size: 0.88rem;
   color: var(--text-main);
   background: #ffffff;
   border: 1px solid var(--beige-border);
   border-radius: var(--radius-sm);
-  padding: 0.52rem 0.75rem;
+  padding: 0.52rem 0.7rem;
 }
 
 .wallet-stat-card {
