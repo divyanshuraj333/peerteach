@@ -69,6 +69,18 @@ const cancelModalBody = document.getElementById('cancel-modal-body');
 
 const toastContainer = document.getElementById('toast-container');
 
+function getCategoryIcon(category) {
+  const map = {
+    Coding: './assets/mentor-tech.svg',
+    Design: './assets/sparkles.svg',
+    Languages: './assets/globe.svg',
+    Music: './assets/guitar.svg',
+    Academics: './assets/books.svg',
+    Productivity: './assets/grad-cap.svg',
+  };
+  return map[category] || './assets/books.svg';
+}
+
 function escapeHtml(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -233,13 +245,14 @@ function renderMarketplace() {
   }
 
   offersGrid.innerHTML = filtered
-    .map((offer) => {
+    .map((offer, idx) => {
       const mentor = getUserById(state, offer.mentorId);
       const openSlots = getOpenSlots(offer, nowMs);
       const isOwnOffer = offer.mentorId === state.currentUserId;
       const isFullyBooked = openSlots.length === 0;
       const { avg, count } = getOfferAverageRating(offer);
       const ratingText = count > 0 ? `★ ${avg} (${count})` : 'New';
+      const iconSrc = getCategoryIcon(offer.category);
 
       let statusBadge = `<span class="badge badge-green">${openSlots.length} open slot${
         openSlots.length === 1 ? '' : 's'
@@ -254,10 +267,13 @@ function renderMarketplace() {
       const btnLabel = isOwnOffer ? 'Your Offer' : isFullyBooked ? 'Fully Booked' : 'Book Session';
 
       return `
-        <article class="offer-card">
+        <article class="offer-card" style="--i: ${idx}">
           <div>
             <div class="offer-card-top">
-              <span class="badge badge-beige">${escapeHtml(offer.category)} · ${escapeHtml(offer.level)}</span>
+              <span class="badge badge-beige">
+                <img src="${iconSrc}" alt="" class="cat-mini-icon" width="16" height="16" />
+                ${escapeHtml(offer.category)} · ${escapeHtml(offer.level)}
+              </span>
               ${statusBadge}
             </div>
             <h3 class="offer-title">${escapeHtml(offer.title)}</h3>

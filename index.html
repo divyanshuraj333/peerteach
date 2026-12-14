@@ -70,57 +70,36 @@
       <div class="sparkle s-4"></div>
       <div class="sparkle s-5"></div>
 
-      <!-- Floating Editorial Skill Cards & Notes -->
+      <!-- Floating Downloaded Vector Illustrations -->
       <div class="float-widget widget-code" data-depth="0.05">
-        <div class="widget-dot-row"><span></span><span></span><span></span></div>
-        <div class="widget-line w-70"></div>
-        <div class="widget-line w-50"></div>
+        <img src="./assets/mentor-tech.svg" alt="" width="56" height="56" />
       </div>
 
       <div class="float-widget widget-peers" data-depth="0.05">
-        <svg viewBox="0 0 90 54" width="84" height="50">
-          <circle cx="45" cy="27" r="20" fill="none" stroke="#4e7d4a" stroke-width="1.6" stroke-dasharray="4 3" class="orbit-ring" />
-          <circle cx="24" cy="27" r="11" fill="#88b580" />
-          <circle cx="24" cy="24" r="4" fill="#faf8f3" />
-          <path d="M17 34a7 7 0 0 1 14 0" fill="#faf8f3" />
-          <circle cx="66" cy="27" r="11" fill="#4e7d4a" />
-          <circle cx="66" cy="24" r="4" fill="#faf8f3" />
-          <path d="M59 34a7 7 0 0 1 14 0" fill="#faf8f3" />
-        </svg>
+        <img src="./assets/student-learn.svg" alt="" width="48" height="48" />
+        <img src="./assets/grad-cap.svg" alt="" width="36" height="36" class="cap-bob" />
       </div>
 
       <div class="float-widget widget-book" data-depth="0.04">
-        <svg viewBox="0 0 48 40" width="38" height="32">
-          <path d="M24 10 C18 6, 8 6, 4 10 L4 32 C8 28, 18 28, 24 32 C30 28, 40 28, 44 32 L44 10 C40 6, 30 6, 24 10 Z" fill="#c5dec0" stroke="#4e7d4a" stroke-width="2" />
-          <line x1="24" y1="10" x2="24" y2="32" stroke="#4e7d4a" stroke-width="2" />
-        </svg>
+        <img src="./assets/books.svg" alt="" width="48" height="48" />
       </div>
 
       <div class="float-widget widget-video" data-depth="0.05">
-        <svg viewBox="0 0 56 38" width="48" height="32">
-          <rect x="2" y="2" width="52" height="34" rx="8" fill="#1f3326" />
-          <polygon points="23,12 23,26 36,19" fill="#c5dec0" />
-        </svg>
+        <img src="./assets/coin.svg" alt="" width="46" height="46" class="coin-spin" />
       </div>
 
       <div class="float-widget widget-music" data-depth="0.06">
+        <img src="./assets/guitar.svg" alt="" width="46" height="46" />
         <span class="note-1">♪</span>
         <span class="note-2">♫</span>
       </div>
 
       <div class="float-widget widget-chat" data-depth="0.04">
-        <svg viewBox="0 0 40 40" width="26" height="26">
-          <path d="M20 33s-11-6.8-11-14.5A6.5 6.5 0 0 1 20 14a6.5 6.5 0 0 1 11 4.5C31 26.2 20 33 20 33Z" fill="#4e7d4a" opacity="0.85" />
-        </svg>
+        <img src="./assets/sparkles.svg" alt="" width="40" height="40" />
       </div>
 
       <div class="float-widget widget-globe" data-depth="0.05">
-        <svg viewBox="0 0 64 64" width="54" height="54">
-          <circle cx="32" cy="32" r="20" fill="#c5dec0" stroke="#4e7d4a" stroke-width="2" />
-          <ellipse cx="32" cy="32" rx="9" ry="20" fill="none" stroke="#4e7d4a" stroke-width="1.6" />
-          <line x1="12" y1="32" x2="52" y2="32" stroke="#4e7d4a" stroke-width="1.6" />
-          <ellipse cx="32" cy="32" rx="28" ry="8" transform="rotate(-24 32 32)" fill="none" stroke="#1f3326" stroke-width="1.6" stroke-dasharray="4 3" />
-        </svg>
+        <img src="./assets/globe.svg" alt="" width="56" height="56" />
       </div>
 
       <!-- Layered Hills & Wooden Fence -->
@@ -256,12 +235,20 @@
     </header>
 
     <main class="app-main">
+      <div class="app-ambient-bg" aria-hidden="true">
+        <div class="amb-orb orb-1"></div>
+        <div class="amb-orb orb-2"></div>
+      </div>
+
       <!-- MODULE 1: SKILL MARKETPLACE -->
       <section id="tab-marketplace" class="tab-panel active">
         <div class="panel-header">
-          <div>
-            <h2>Skill Marketplace</h2>
-            <p class="panel-desc">Browse student-led sessions. Book a slot over the next 7 days using your time credits.</p>
+          <div class="panel-title-wrap">
+            <img src="./assets/books.svg" alt="" class="panel-hero-icon" width="48" height="48" />
+            <div>
+              <h2>Skill Marketplace</h2>
+              <p class="panel-desc">Browse student-led sessions. Book a slot over the next 7 days using your time credits.</p>
+            </div>
           </div>
           <div class="marketplace-stats" id="marketplace-stats"></div>
         </div>
@@ -304,9 +291,12 @@
       <!-- MODULE 4: MY SESSIONS -->
       <section id="tab-sessions" class="tab-panel hidden">
         <div class="panel-header">
-          <div>
-            <h2>My Sessions</h2>
-            <p class="panel-desc">Track your booked, completed, and cancelled sessions. Cancel 2+ hours early for a 100% refund.</p>
+          <div class="panel-title-wrap">
+            <img src="./assets/grad-cap.svg" alt="" class="panel-hero-icon" width="48" height="48" />
+            <div>
+              <h2>My Sessions</h2>
+              <p class="panel-desc">Track your booked, completed, and cancelled sessions. Cancel 2+ hours early for a 100% refund.</p>
+            </div>
           </div>
           <div class="session-filter-pills" id="session-status-filters">
             <button class="pill-btn active" data-status="all" type="button">All</button>
@@ -322,9 +312,12 @@
       <!-- MODULE 2: CREDIT WALLET -->
       <section id="tab-wallet" class="tab-panel hidden">
         <div class="panel-header">
-          <div>
-            <h2>Credit Wallet & Ledger</h2>
-            <p class="panel-desc">Every credit change is recorded. Your balance always equals starting credits plus ledger entries.</p>
+          <div class="panel-title-wrap">
+            <img src="./assets/coin.svg" alt="" class="panel-hero-icon coin-spin" width="48" height="48" />
+            <div>
+              <h2>Credit Wallet & Ledger</h2>
+              <p class="panel-desc">Every credit change is recorded. Your balance always equals starting credits plus ledger entries.</p>
+            </div>
           </div>
         </div>
 
@@ -354,9 +347,12 @@
       <!-- MODULE 5: MENTOR DESK -->
       <section id="tab-mentor" class="tab-panel hidden">
         <div class="panel-header">
-          <div>
-            <h2>Mentor Desk</h2>
-            <p class="panel-desc">Publish new skill offers and mark booked sessions as completed once their start time has passed.</p>
+          <div class="panel-title-wrap">
+            <img src="./assets/mentor-tech.svg" alt="" class="panel-hero-icon" width="48" height="48" />
+            <div>
+              <h2>Mentor Desk</h2>
+              <p class="panel-desc">Publish new skill offers and mark booked sessions as completed once their start time has passed.</p>
+            </div>
           </div>
         </div>
 
